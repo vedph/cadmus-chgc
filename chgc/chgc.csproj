@@ -6,9 +6,9 @@
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
 		<RootNamespace>Cadmus.Chgc.Cli</RootNamespace>
-		<Version>5.0.2</Version>
-		<FileVersion>5.0.2</FileVersion>
-		<AssemblyVersion>5.0.2</AssemblyVersion>
+		<Version>5.0.3</Version>
+		<FileVersion>5.0.3</FileVersion>
+		<AssemblyVersion>5.0.3</AssemblyVersion>
 	</PropertyGroup>
 
 	<ItemGroup>
@@ -29,15 +29,15 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Cadmus.Index.Ef.PgSql" Version="18.1.0" />
+		<PackageReference Include="Cadmus.Index.Ef.PgSql" Version="18.1.2" />
 		<PackageReference Include="Microsoft.Extensions.Configuration" Version="11.0.0" />
 		<PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="11.0.0" />
 		<PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="11.0.0" />
 		<PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.0" />
 		<PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="11.0.0" />
-		<PackageReference Include="Serilog" Version="4.4.0" />
-		<PackageReference Include="Serilog.Extensions.Logging" Version="11.0.0" />
-		<PackageReference Include="Serilog.Sinks.File" Version="7.0.0" />
+		<PackageReference Include="Serilog" Version="4.4.2" />
+		<PackageReference Include="Serilog.Extensions.Logging" Version="11.0.1" />
+		<PackageReference Include="Serilog.Sinks.File" Version="8.0.0" />
 		<PackageReference Include="Spectre.Console" Version="0.57.2" />
 		<PackageReference Include="Spectre.Console.Cli" Version="0.57.2" />
 	</ItemGroup>

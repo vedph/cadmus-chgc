@@ -1,5 +1,9 @@
 # History
 
+## 5.0.3
+
+- 2026-12-07: updated packages.
+
 ## 5.0.2
 
 - 2026-11-25: updated packages.
