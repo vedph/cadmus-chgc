@@ -1,0 +1,51 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<TargetFramework>net11.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Compile Remove="Services\**" />
+		<Content Remove="Services\**" />
+		<EmbeddedResource Remove="Services\**" />
+		<None Remove="Services\**" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Cadmus.Api.Config" />
+		<PackageReference Include="Cadmus.Api.Controllers" />
+		<PackageReference Include="Cadmus.Api.Controllers.Import" />
+		<PackageReference Include="Cadmus.Api.Models" />
+		<PackageReference Include="Cadmus.Api.Services" />
+		<PackageReference Include="Cadmus.Graph.Extras" />
+		<PackageReference Include="Cadmus.Import" />
+		<PackageReference Include="Cadmus.Import.Excel" />
+		<PackageReference Include="Cadmus.Seed.General.Parts" />
+		<PackageReference Include="Cadmus.Seed.Img.Parts" />
+		<PackageReference Include="Cadmus.Seed.Philology.Parts" />
+		<PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
+		<PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" />
+		<PackageReference Include="Microsoft.AspNetCore.OpenApi" />
+		<PackageReference Include="Newtonsoft.Json" />
+		<PackageReference Include="Polly" />
+		<PackageReference Include="Scalar.AspNetCore" />
+		<PackageReference Include="Serilog" />
+		<PackageReference Include="Serilog.AspNetCore" />
+		<PackageReference Include="Serilog.Exceptions" />
+		<PackageReference Include="Serilog.Extensions.Hosting" />
+		<PackageReference Include="Serilog.Extensions.Logging" />
+		<PackageReference Include="Serilog.Sinks.Console" />
+		<PackageReference Include="Serilog.Sinks.File" />
+		<PackageReference Include="Serilog.Sinks.MongoDB" />
+		<PackageReference Include="Serilog.Sinks.Postgresql.Alternative" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\Cadmus.Chgc.Export\Cadmus.Chgc.Export.csproj" />
+	  <ProjectReference Include="..\Cadmus.Chgc.Import\Cadmus.Chgc.Import.csproj" />
+	  <ProjectReference Include="..\Cadmus.Chgc.Services\Cadmus.Chgc.Services.csproj" />
+	</ItemGroup>
+
+</Project>

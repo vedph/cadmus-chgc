@@ -1,5 +1,12 @@
 # History
 
+## 7.0.0
+
+- 2026-12-15:
+  - moved API into this solution.
+  - unified version.
+  - migrated to MTP.
+
 ## 5.0.3
 
 - 2026-12-07: updated packages.

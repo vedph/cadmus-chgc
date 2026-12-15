@@ -1,6 +1,11 @@
 <Solution>
   <Folder Name="/Solution Items/">
     <File Path="CHANGELOG.md" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="docker-compose.yml" />
+    <File Path="Dockerfile" />
+    <File Path="global.json" />
     <File Path="Pack.bat" />
     <File Path="Push.bat" />
     <File Path="PushLocal.bat" />
@@ -12,5 +17,6 @@
   <Project Path="Cadmus.Chgc.Parts.Test/Cadmus.Chgc.Parts.Test.csproj" />
   <Project Path="Cadmus.Chgc.Parts/Cadmus.Chgc.Parts.csproj" />
   <Project Path="Cadmus.Chgc.Services/Cadmus.Chgc.Services.csproj" />
+  <Project Path="CadmusChgcApi/CadmusChgcApi.csproj" />
   <Project Path="chgc/chgc.csproj" />
 </Solution>
