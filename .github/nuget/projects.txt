@@ -1,0 +1,8 @@
+# Projects to publish, one path per line, relative to the repository root.
+# List dependencies first: each project comes after those it depends on.
+# Only the projects listed here are ever packed. Lines with # are comments.
+
+Cadmus.Chgc.Parts/Cadmus.Chgc.Parts.csproj
+Cadmus.Chgc.Export/Cadmus.Chgc.Export.csproj
+Cadmus.Chgc.Import/Cadmus.Chgc.Import.csproj
+Cadmus.Chgc.Services/Cadmus.Chgc.Services.csproj

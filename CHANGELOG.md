@@ -4,8 +4,10 @@
 
 - 2026-12-15:
   - moved API into this solution.
+  - updated packages.
   - unified version.
   - migrated to MTP.
+  - NuGet trusted publishing.
 
 ## 5.0.3
 
